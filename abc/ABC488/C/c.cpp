@@ -15,5 +15,9 @@ int main(){
         nums.push_back(j-i);
         i=j;
     }
+    if(S.back() == '0') nums.push_back(0);
+
+    
+
     return 0;
 }
