@@ -14,7 +14,7 @@ int main(){
 
     for(ll i=0; i<N; i++){
         for(ll j=0; j<N; j++){
-            cin >> A.at(i).at(j);
+            cin >> A[i][j];
         }
     }
 
@@ -41,13 +41,17 @@ int main(){
 
             if(count[nx][ny] != 0) continue;
 
-            if(count[nx][ny] % 2 == 0){
-                if(A[current.x][current.y] <= A[nx][ny]) continue;
+            // cout << "nx: " << nx << ", ny: " << ny << ", A[x][y]: " << A[current.x][current.y] << ", A[nx][ny]: " << A[nx][ny] << endl;
+            if((nx+ny) % 2 == 0){
+                // 奇数番目に食べる
+                if(A[current.x][current.y] >= A[nx][ny]) continue;
             } else {
+                // 偶数番目に食べる
                 if(A[current.x][current.y] <= A[nx][ny]) continue;
             }
 
             count[nx][ny] = count[current.x][current.y] + 1;
+            // cout << "nx: " << nx << ", ny: " << ny << ", count[nx][ny]: " << count[nx][ny] << endl;
 
             q.push({nx, ny});
         }
