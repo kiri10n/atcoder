@@ -2,5 +2,7 @@
 using namespace std;
  
 int main() {
-  cout << "Hello, world!" << endl;
+  int A,B;
+  cin>>A>>B;
+  cout<<A+B<<endl;
 }
