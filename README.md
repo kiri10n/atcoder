@@ -23,3 +23,13 @@ sudo apt install build-essential
 
 設定 > GitHub > Copilot > Enabled
 cppを追加してfalseにしたらc++だけ補完されなくなる
+
+## インクルードの設定
+
+macOSでは以下を`~/.zprofile`に追加
+
+`*******`は適切に置き換える
+
+```bash
+export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:*******/include
+```
