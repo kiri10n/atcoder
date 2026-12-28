@@ -24,6 +24,12 @@ sudo apt install build-essential
 設定 > GitHub > Copilot > Enabled
 cppを追加してfalseにしたらc++だけ補完されなくなる
 
+```json
+  "github.copilot.enable": {
+    "cpp": false,
+  },
+```
+
 ## インクルードの設定
 
 macOSでは以下を`~/.zprofile`に追加
