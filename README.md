@@ -39,3 +39,14 @@ macOSでは以下を`~/.zprofile`に追加
 ```bash
 export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:*******/include
 ```
+
+## タブ数の変更
+
+VSCodeのsetting.jsonで以下を追記
+
+```json
+  "[cpp]": {
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+  },
+```
